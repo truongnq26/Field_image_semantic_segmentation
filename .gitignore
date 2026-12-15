@@ -1,0 +1,52 @@
+# Local runtime and upstream editable installs (not project source to publish)
+/env/
+/conda-pkgs/
+/cache/
+/pip-cache/
+/driver-compat-580.173.02/
+/mmcv-src/
+/repo/
+/mmcv-build.log
+
+# Data and compatibility symlinks; real artifacts live outside this directory
+/data/
+/pretrained
+/checkpoints
+/outputs
+/work_dirs
+/research/data
+/research/data_2000
+/research/data_2000_backup_*
+/research/backups
+/research/results
+/research/work_dirs
+/research/output
+/research/previews
+/research/tmp
+/research/manuscripts
+/research/external/**/results
+/Train1-*/
+
+# Do not accidentally publish weights, recordings, datasets, or credentials
+*.pth
+*.pt
+*.onnx
+*.engine
+*.mp4
+*.avi
+*.mov
+*.zip
+*.tar
+*.tar.gz
+*.7z
+*.log
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Nested upstream git history; retain its Python/config source and licenses
+**/.git/

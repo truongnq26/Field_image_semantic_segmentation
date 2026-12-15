@@ -1,0 +1,254 @@
+[
+  {
+    "path": ".gitignore",
+    "sha256": "9d33d5eef4888dbadd2e09efb36ff222d52bcfd673bb4355fe4bb4e98748ccd4"
+  },
+  {
+    "path": "README.md",
+    "sha256": "8ded38fd365022a376de1c5e3ad7900b70b51d49a0545865642de1d6b31bf740"
+  },
+  {
+    "path": "activate.sh",
+    "sha256": "5ca6c10d82644d4c229b2d16f23b4939bcf91d104189763e0514c24bde9b837b"
+  },
+  {
+    "path": "research/configs/data_row_v2_1/README_RUN.md",
+    "sha256": "e454b2775649a0f7d8995fad7bc9a4b15acd9ef8179662ad34598a6b986bdcae"
+  },
+  {
+    "path": "research/configs/data_row_v2_1/agri_pidnet_s_4class_seed42.py",
+    "sha256": "33c51b8bcb4ca81a8e07a6afbb668fbfe01c353d0dfc52148fa535536259f9c8"
+  },
+  {
+    "path": "research/configs/data_row_v2_1/agri_pidnet_s_4class_seed43.py",
+    "sha256": "1916fe06061fcd289a1a15a31a664fa5c2167d3976b134e8725663c2c19312ff"
+  },
+  {
+    "path": "research/configs/data_row_v2_1/agri_pidnet_s_4class_seed44.py",
+    "sha256": "3b7399093ce7188bb7cedccd805a4307bacaf21f584240ee0b568fd8b9357ab1"
+  },
+  {
+    "path": "research/configs/data_row_v2_1/common.py",
+    "sha256": "c8eb6422c34af3b33067c3a6d4f4350d79aa09192a991c0765f4f00269cda14a"
+  },
+  {
+    "path": "research/configs/data_row_v2_1/deeplabv3plus_r34_4class_seed42.py",
+    "sha256": "f3c57f1b909a37416bfb2a89ff3ef95b6e2dabc120e5f26b8fd099e1a78c308b"
+  },
+  {
+    "path": "research/configs/data_row_v2_1/deeplabv3plus_r34_4class_seed43.py",
+    "sha256": "ffe02a2c9b6f6cc931058ff94daf5e4b662010ec3c1d23177404749f93da0b5c"
+  },
+  {
+    "path": "research/configs/data_row_v2_1/deeplabv3plus_r34_4class_seed44.py",
+    "sha256": "1efb43119220a662176cf7a29a44a693d4385056f52244be8674ff697bed5014"
+  },
+  {
+    "path": "research/configs/data_row_v2_1/segformer_b0_4class_seed42.py",
+    "sha256": "0c4e0d8b3b3f81ed3514b5b2340f711f3257a488fbdf5e6d8f9321654f5d0a47"
+  },
+  {
+    "path": "research/configs/data_row_v2_1/segformer_b0_4class_seed43.py",
+    "sha256": "b2d2c3b0c670b4b72a8ab00fb6450dc1d294a4bac0171ccea989c3f94bddb119"
+  },
+  {
+    "path": "research/configs/data_row_v2_1/segformer_b0_4class_seed44.py",
+    "sha256": "be75742a30f5bb73e18e75148cb29178ff1b405fbcfc6f5b75d6632416a31ba5"
+  },
+  {
+    "path": "research/external/agri_pidnet_official/LICENSE",
+    "sha256": "d29182270f7ac836e9520198a615162de63943d644d1f401b2fd157fc7704242"
+  },
+  {
+    "path": "research/external/agri_pidnet_official/README.md",
+    "sha256": "b8f84388e3fad583f2cce22c45d1147d45861de705484603059b37ac1f02779e"
+  },
+  {
+    "path": "research/external/agri_pidnet_official/agri_pidnet/__init__.py",
+    "sha256": "ef423f5889278bab5fddf23b4b900f0b5df9a0a70a7c8c49b05affa56dbd3ad2"
+  },
+  {
+    "path": "research/external/agri_pidnet_official/agri_pidnet/checkpoint.py",
+    "sha256": "d1b08bc370037f84cd45de9ba396d95883e03c4d1f1e0b80d87de4bda944a09f"
+  },
+  {
+    "path": "research/external/agri_pidnet_official/agri_pidnet/dataset.py",
+    "sha256": "96399565342d827ad30ff69f90aa787b68a1e24028998c040f7b3618d7e3d7ff"
+  },
+  {
+    "path": "research/external/agri_pidnet_official/agri_pidnet/model.py",
+    "sha256": "29571f8bf750c58b6ca0d00126b567b3a9c9693f2fcc41aef8b8341b5c7a51b7"
+  },
+  {
+    "path": "research/external/agri_pidnet_official/agri_pidnet/segmentor.py",
+    "sha256": "16dc0186e580a0cdcb91c0bd9a29e550e4c59e25ae3a5ab864a3d5779c7fb1f3"
+  },
+  {
+    "path": "research/external/agri_pidnet_official/configs/agri_pidnet_s.py",
+    "sha256": "55cbfac61777f1acea4b24e9a3d90e32a499007145d53442d7f020d7bd6bc96c"
+  },
+  {
+    "path": "research/external/agri_pidnet_official/configs/experiment_matrix.yaml",
+    "sha256": "5c2803c72260fb93e1231003e726e30bc89d814545faf1649a0bbf56d821ef23"
+  },
+  {
+    "path": "research/external/agri_pidnet_official/tools/augment_training_set.py",
+    "sha256": "82b40c1a1ef58fef7f4dfd5d6e6bd5d4fe41ac3e126542913ee126f72c6ca1fa"
+  },
+  {
+    "path": "research/external/agri_pidnet_official/tools/benchmark_efficiency.py",
+    "sha256": "993adf9671990b68770f29e8796935607a9fd943070ceb378806d4e037ac2935"
+  },
+  {
+    "path": "research/external/agri_pidnet_official/tools/cross_crop_bootstrap.py",
+    "sha256": "db8731944832da1218896d53c5fb257fd74015aca4a40843062ad281f1ff1a0c"
+  },
+  {
+    "path": "research/external/agri_pidnet_official/tools/evaluate.py",
+    "sha256": "6765943b7b284381794802afdb7f7a6912ccdb034c2710944517e7f24cd34464"
+  },
+  {
+    "path": "research/external/agri_pidnet_official/tools/train.py",
+    "sha256": "e11ae99cc7d6a5c01246bba1f67c5858d2982df72561c6c97e8fb80d50795acc"
+  },
+  {
+    "path": "research/hooks/__init__.py",
+    "sha256": "8a17fe03e7e4314f6b87b5f670b59a02c4de167603af6ef8de0d0efd9a9d590b"
+  },
+  {
+    "path": "research/hooks/delayed_early_stopping_hook.py",
+    "sha256": "4e7ab1f94f2d88944c67f4cbe10b45b1219ed5264c19b9bbe378b6226624aed4"
+  },
+  {
+    "path": "research/hooks/low_lr_early_stopping_hook.py",
+    "sha256": "df24ca83dcaeb8294cc7a0056023a6360a92e9e90166058a3ce01d44df900640"
+  },
+  {
+    "path": "research/models/__init__.py",
+    "sha256": "81ef62535b5c405aae44cb418a8480d997f33a1da47acd94a552940557f9f1c4"
+  },
+  {
+    "path": "research/models/masked_dice_loss.py",
+    "sha256": "4d2a85368597aa68a630c35f491c4beda42629c99485666edfb9b73f402f6f58"
+  },
+  {
+    "path": "research/models/resnet_unet_head.py",
+    "sha256": "f2b0934fe8c71702425ff8128ac08efe28cef632d29ad757cd792bd8a4e58b73"
+  },
+  {
+    "path": "research/scripts/audit_labelme_integrity.py",
+    "sha256": "e37a1fc7886c5b370f069544a481f5715a69953c3306452a95471adb4603818f"
+  },
+  {
+    "path": "research/scripts/benchmark_completed_v2_1.py",
+    "sha256": "954e8dbdc711cd2956f56b054910a7abb3d8e48c5067873a530988649b99464b"
+  },
+  {
+    "path": "research/scripts/build_data_row_v2.py",
+    "sha256": "36b5906ff2a092537eea267d27b08e4d291b48e4b3ee36dbca4742dfd6d24fc6"
+  },
+  {
+    "path": "research/scripts/build_labelme_test_dataset.py",
+    "sha256": "c72676fd170100a466aeb64e9f4bd97642335bb8e3482105ced6ede556ef6a1f"
+  },
+  {
+    "path": "research/scripts/build_locked_semantic_dataset.py",
+    "sha256": "58327acc59c4b37aaa93e5735d6382af2a154ad6087656e0240637c9ebecc61d"
+  },
+  {
+    "path": "research/scripts/build_semantic_dataset.py",
+    "sha256": "92b86f75b321c62500b4b21e07e43ee684b9d74d7c85ba51b79f4b9fb8f93ad9"
+  },
+  {
+    "path": "research/scripts/capture_row_v2_environment.py",
+    "sha256": "c3a859216635eff2bbc1abad07905e010bc240bbdd6baddd25accdea4ac3e95a"
+  },
+  {
+    "path": "research/scripts/collect_completed_v2_1.py",
+    "sha256": "eb256bdd739d0ceabef7e49bdaa7294e6c8868d12ad913b305c3275efa0098e6"
+  },
+  {
+    "path": "research/scripts/compare_models_single_image.py",
+    "sha256": "87482398f47ef7df7dfba9e985cf9ae420b4d1a9001daa7066fb4a7419cce04b"
+  },
+  {
+    "path": "research/scripts/create_completed_v2_1_report.py",
+    "sha256": "d7cc542615e0c1c93ce2f6a19836ffea61f1a5074bb1fb65a8381e2e130cc712"
+  },
+  {
+    "path": "research/scripts/evaluate_data_row.py",
+    "sha256": "7cfb3d9345332f60c11213e4a4943b74c2022dcc5c6b94d55c0a04a410dc134b"
+  },
+  {
+    "path": "research/scripts/infer.py",
+    "sha256": "67341c086b98d11c97f82a567a1ee7b1b27040ce9d3f719acea5386abd1801cb"
+  },
+  {
+    "path": "research/scripts/infer_image_folder.py",
+    "sha256": "6da4c8cccb6c7889f5b57b40179ae037663fabd325da0a2df5c5d8e0f3eae0aa"
+  },
+  {
+    "path": "research/scripts/infer_video.py",
+    "sha256": "d42621c17b6f5c03352af385b790beb16e8d608d5a6bcc82acd196fca5ee6dbf"
+  },
+  {
+    "path": "research/scripts/plot_curves.py",
+    "sha256": "aa4c9320fc0b3b3a151e60c89512c96a7c216c0d1821fc828662e81cc260f9b6"
+  },
+  {
+    "path": "research/scripts/plot_training_nine_seeds.py",
+    "sha256": "8cb04da5a30d033d09bb754415bd738caab5871d15f465da51d4b77f48b76a8f"
+  },
+  {
+    "path": "research/scripts/prepare_dataset.py",
+    "sha256": "fa0302de39bc0dec541efdac91d8c32545f063ea2f917557e09e6cee590324d6"
+  },
+  {
+    "path": "research/scripts/remove_empty_data2000_polygons.py",
+    "sha256": "8c4daa40dd49c631d475a4e6d3065ddafefbf0f897a6b85c341c2d23e2d20843"
+  },
+  {
+    "path": "research/scripts/smoke_data_row_v2.py",
+    "sha256": "c2435d483e42c56b4da06d778e4b360101db1d94bb54c1553ed6792235cfe0f8"
+  },
+  {
+    "path": "research/scripts/test_external_completed_three.py",
+    "sha256": "51e99a348c3c3f4d0de99ecb7298f4aa79c9413074d95ac62aaf3c84d2ccda7b"
+  },
+  {
+    "path": "research/scripts/test_low_lr_early_stopping.py",
+    "sha256": "721540eaccdd502a562df3652e59d37530e366861586eed7022e022496bc48ea"
+  },
+  {
+    "path": "research/scripts/test_masked_dice.py",
+    "sha256": "7bdbebccae8e48a5d1b06fa710ec5f7ae53c4ebc72e4b8856653605812442d32"
+  },
+  {
+    "path": "research/scripts/test_row_v2_scheduler.py",
+    "sha256": "7062db8c6130cd09491db54e1dea307ff429be601d8016e745f6102289c8377b"
+  },
+  {
+    "path": "research/scripts/test_video_completed_three.py",
+    "sha256": "d3a049ff37b663f49acd360f4e61fbabe0309ef5bf52f26f69aad80c01bf32ae"
+  },
+  {
+    "path": "research/scripts/test_visualize_5x3.py",
+    "sha256": "a86e1f98a4badb3fca6f45bee8bb3c484a7fe13e84934d45e7a642bd39f9b4b5"
+  },
+  {
+    "path": "research/scripts/verify_data_row_v2.py",
+    "sha256": "932f30c804296e0c97c02eedb809c024aec235b75cc57829cccde517bb2e9eba"
+  },
+  {
+    "path": "research/transforms/__init__.py",
+    "sha256": "d71457060ed49ce1d440ce396ec358a1fc39bcddafa556089ed4362b86039032"
+  },
+  {
+    "path": "research/transforms/field_augment.py",
+    "sha256": "c75fc4bad9285b298375188789c5e5871c8665891c0594a4a214b04db37daba1"
+  },
+  {
+    "path": "run.sh",
+    "sha256": "18e65ab776d479fb41efb527e72f1348e305dd72824dbfd32548c5e5d7d88e05"
+  }
+]
